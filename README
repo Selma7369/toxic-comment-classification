@@ -1,0 +1,132 @@
+# Toxic Comment Classification (NLP Project)
+
+## Description
+
+Ce projet consiste à construire un modèle de classification de texte pour détecter différents types de commentaires toxiques.
+
+Il est basé sur un challenge Kaggle :
+
+🔗 Compétition : https://www.kaggle.com/competitions/dl-assignment-toxic-comment-classification/overview  
+🔗 Dataset : https://www.kaggle.com/competitions/dl-assignment-toxic-comment-classification/data  
+
+Les commentaires sont classés en trois catégories :
+
+* **Insult**
+* **Threat**
+* **Sexual Harassment**
+
+Ce type de système peut être utilisé dans des outils de modération automatique pour filtrer les contenus nuisibles.
+---
+
+## Objectif
+
+L’objectif principal est de transformer du texte brut en données exploitables par un modèle de machine learning, puis de prédire correctement la catégorie d’un commentaire.
+
+---
+
+## Dataset
+
+Le dataset contient :
+
+* une colonne `text` : le commentaire
+* une colonne `label` : la catégorie associée
+
+Chaque ligne correspond à un commentaire annoté.
+
+---
+
+## Étapes du projet
+
+### 1. Nettoyage des données
+
+* Conversion en minuscules
+* Suppression des caractères spéciaux
+* Nettoyage des espaces
+
+### 2. Vectorisation (TF-IDF)
+
+Le texte est transformé en vecteurs numériques à l’aide de TF-IDF pour représenter l’importance des mots.
+
+### 3. Encodage des labels
+
+Les catégories textuelles sont converties en valeurs numériques.
+
+### 4. Entraînement du modèle
+
+Utilisation d’une **régression logistique**, un modèle simple mais efficace pour ce type de problème.
+
+### 5. Évaluation
+
+Les performances sont mesurées avec :
+
+* Accuracy
+* F1-score
+* Matrice de confusion
+
+---
+
+## Résultats
+
+* Accuracy initiale : ~70%
+* Accuracy après amélioration (n-grams) : **~71%**
+
+Le modèle arrive à capturer des patterns intéressants, même s’il reste des confusions entre certaines classes proches.
+
+---
+
+## Améliorations
+
+Une version améliorée a été testée avec :
+
+* des **n-grams (unigrammes + bigrammes)**
+* plus de features TF-IDF
+
+Cela permet une légère amélioration des performances.
+
+---
+
+## Exemple d’utilisation
+
+```python
+predict_comment("you are so stupid")
+# Output : Insult
+```
+
+---
+
+## Limites
+
+* Modèle simple (pas de deep learning)
+* Difficulté à distinguer certaines classes proches
+* Sensibilité au contexte limité
+
+---
+
+## Perspectives
+
+Quelques pistes d’amélioration :
+
+* Utiliser des modèles plus avancés (BERT, transformers)
+* Ajouter plus de données
+* Améliorer le preprocessing (lemmatisation, stopwords, etc.)
+
+---
+
+## Technologies utilisées
+
+* Python
+* Pandas
+* Scikit-learn
+* Matplotlib / Seaborn
+
+## Context
+ 
+Projet réalisé dans le cadre d’un apprentissage en NLP et machine learning.
+
+
+## Auteur
+
+LALOU Selma
+
+
+
