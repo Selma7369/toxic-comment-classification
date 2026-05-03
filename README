@@ -6,8 +6,8 @@ Ce projet consiste à construire un modèle de classification de texte pour dét
 
 Il est basé sur un challenge Kaggle :
 
-🔗 Compétition : https://www.kaggle.com/competitions/dl-assignment-toxic-comment-classification/overview  
-🔗 Dataset : https://www.kaggle.com/competitions/dl-assignment-toxic-comment-classification/data  
+ Compétition : https://www.kaggle.com/competitions/dl-assignment-toxic-comment-classification/overview  
+ Dataset : https://www.kaggle.com/competitions/dl-assignment-toxic-comment-classification/data  
 
 Les commentaires sont classés en trois catégories :
 
